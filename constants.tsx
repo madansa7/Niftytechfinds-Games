@@ -1,0 +1,30 @@
+
+import { GameMetadata } from './types';
+
+export const GAMES: GameMetadata[] = [
+  { id: 'snake', title: 'Nifty Snake', description: 'Retro snake with hardware acceleration.', icon: '🐍', category: 'Classic', color: 'bg-green-500' },
+  { id: 'trivia', title: 'Tech Quiz', description: 'Master tech history in a high-stakes quiz.', icon: '🧠', category: 'Puzzle', color: 'bg-blue-600' },
+  { id: 'memory', title: 'Silicon Match', description: 'Test memory with silicon components.', icon: '💾', category: 'Puzzle', color: 'bg-purple-500' },
+  { id: 'hangman', title: 'Term-Man', description: 'Guess terminology before system failure.', icon: '🪑', category: 'Puzzle', color: 'bg-red-500' },
+  { id: 'tictactoe', title: 'AI Logic', description: 'Compete against the machine circuit.', icon: '❌', category: 'Classic', color: 'bg-indigo-500' },
+  { id: 'clicker', title: 'Startup Clicker', description: 'Scale your unicorn valuation rapidly.', icon: '🦄', category: 'Action', color: 'bg-pink-500' },
+  { id: 'minesweeper', title: 'Bug Sweeper', description: 'Clear the code from hidden bugs.', icon: '💣', category: 'Classic', color: 'bg-gray-600' },
+  { id: '2048', title: 'Binary 2048', description: 'Merge bits into a superpower block.', icon: '🔢', category: 'Puzzle', color: 'bg-amber-600' },
+  { id: 'pong', title: 'Cyber Pong', description: 'Ultra-fast low latency table tennis.', icon: '🏓', category: 'Classic', color: 'bg-emerald-600' },
+  { id: 'breakout', title: 'Firewall Break', description: 'Bypass the firewall brick by brick.', icon: '🧱', category: 'Action', color: 'bg-teal-500' },
+  { id: 'flappy', title: 'Nifty Bird', description: 'Navigate the data center obstacles.', icon: '🐦', category: 'Action', color: 'bg-sky-500' },
+  { id: 'simon', title: 'Sequence Play', description: 'Replicate complex logic patterns.', icon: '🚨', category: 'Classic', color: 'bg-yellow-500' },
+  { id: 'rps', title: 'Rock Paper AI', description: 'RPS simulation with neural logic.', icon: '✂️', category: 'Classic', color: 'bg-orange-500' },
+  { id: 'sudoku', title: 'Data Sudoku', description: 'Organize the database clusters.', icon: '🧩', category: 'Puzzle', color: 'bg-violet-600' },
+  { id: 'wordle', title: 'Tech Wordle', description: 'Decrypt the 5-letter access key.', icon: '🔠', category: 'Puzzle', color: 'bg-rose-500' },
+  { id: 'flood', title: 'Color Flood', description: 'Propagate color through the grid.', icon: '🎨', category: 'Puzzle', color: 'bg-cyan-500' },
+  { id: 'tower', title: 'Server Stack', description: 'Build the ultimate server tower.', icon: '🗼', category: 'Action', color: 'bg-fuchsia-600' },
+  { id: 'typing', title: 'Dev Type', description: 'Benchmark your lines of code per minute.', icon: '⌨️', category: 'Action', color: 'bg-blue-400' },
+  { id: 'connect4', title: 'Link Four', description: '4-node strategy in the matrix.', icon: '🔵', category: 'Classic', color: 'bg-indigo-700' },
+  { id: 'invaders', title: 'Pixel Invaders', description: 'Defend the stack from intruders.', icon: '🛸', category: 'Action', color: 'bg-red-600' },
+  { id: 'maze', title: 'Packet Route', description: 'Find the exit node in the maze.', icon: '🌀', category: 'Puzzle', color: 'bg-emerald-400' },
+  { id: 'whack', title: 'Whack-a-Bug', description: 'Manually patch appearing vulnerabilities.', icon: '🔨', category: 'Action', color: 'bg-orange-600' },
+  { id: 'reaction', title: 'Ping Test', description: 'Measure your cognitive ping speed.', icon: '⚡', category: 'Action', color: 'bg-yellow-400' },
+  { id: 'jump', title: 'Binary Jump', description: 'Vertical platforming through code blocks.', icon: '🏃', category: 'Action', color: 'bg-lime-500' },
+  { id: 'hex', title: 'Hex Match', description: 'Identify the correct color palette hex.', icon: '🛑', category: 'Puzzle', color: 'bg-purple-700' },
+];
